@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Secrets and local settings (never commit your API key)
+.env
+
+# Generated, intentionally vulnerable cases and results
+data/
+*.db
+*.log
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store

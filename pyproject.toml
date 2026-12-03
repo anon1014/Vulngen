@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vulngen"
+version = "0.3.0"
+description = "Generate verified, intentionally vulnerable test cases with Gemini and score vulnerability detectors against them."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.38",
+    "google-genai>=1.0",
+    "pydantic>=2.6",
+    "pandas>=2.0",
+    "python-dateutil>=2.8",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+# Traditional scanners installable from PyPI. Semgrep supports macOS and Linux (use WSL on Windows).
+scanners = [
+    "bandit>=1.7",
+    "semgrep>=1.80",
+]
+
+[project.scripts]
+vulngen = "vulngen.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+vulngen = [
+    "resources/env.example",
+    "resources/sandbox/*",
+    "resources/samples/*/*",
+]
