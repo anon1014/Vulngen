@@ -32,7 +32,7 @@ which is much slower.
 
 ## Install
 
-You'll receive a file named `vulngen-0.3.0-py3-none-any.whl`.
+Inside the zip file there is a file named `vulngen-0.3.0-py3-none-any.whl`.
 
 **Option A: pipx (recommended).** This installs the `vulngen` command in its own isolated environment.
 
