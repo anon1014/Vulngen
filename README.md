@@ -181,3 +181,7 @@ rm -rf ~/.vulngen               # deletes your settings and generated cases
 python -m pip install build
 python -m build                 # writes dist/vulngen-0.3.0-py3-none-any.whl and a .tar.gz
 ```
+
+## AI usage
+This project was made with the help of Claude (Opus 5.5), which generated almost all of the code. 
+Claude also helped plan out how this project would be implemented.
